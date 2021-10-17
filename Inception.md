@@ -8,8 +8,8 @@
 | HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | 5 | 2 | [Tareas HU04](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/1) | Jhina Rivera |
 | HU05 | Consultar el listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | 5 | 2 | [Tareas HU05](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/1) | Hector Varón|
 | HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | 5 | 3 | [Tareas HU06](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/1) | Rafael Matiz|
-| HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | 5 | 3 | [Tareas HU07](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/1) | Hector Varón|
-| HU08 | Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | 5 | 3 | [Tareas HU08](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/1) | Rafael Matiz|
+| HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | 7 | 3 | [Tareas HU07](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/1) | Hector Varón|
+| HU08 | Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | 6 | 3 | [Tareas HU08](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/1) | Rafael Matiz|
 
 ## Diseño UX/UI
 
