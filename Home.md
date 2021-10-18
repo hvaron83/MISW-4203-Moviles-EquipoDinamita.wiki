@@ -1,5 +1,5 @@
 ## Información del equipo de desarrollo
-Proyecto: Vinilos app versión Móvil
+Proyecto: Vinilos Mobile
 | Integrantes | Correo | Rol |
 | ------ | ------ | ------ |
 |  Jhina Rivera| jm.riveraa@uniandes.edu.co | Desarrollador de producto  |  
