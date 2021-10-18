@@ -13,6 +13,8 @@
 
 ## Diseño UX/UI
 
+[Prototipo digital (WireFrame) Vinilos Mobile](https://www.figma.com/proto/0X6lzMYUNkZtcTQa8qLi0d/Vinilos-Mobile?node-id=9%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=9%3A3)
+
 
 
 ## Retrospectiva
