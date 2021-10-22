@@ -1,13 +1,16 @@
 ## Información general
 Franja horaria reuniones: lunes a las 8:00 PM GMT-5.
 
-### Semana 1
+### Inception Acta Semana 1
 
 Soporte reunión: [Acta reunión 11 de octubre  de 2021](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EbqeQTC6IUtOvolhpv3U5EYBl3EdiEZCDrIDngdj55HqMg?e=G5UQe8)
 
-Contrato de equipo de trabajo: puede consultarlo en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ESEY37lD4a1KjbhnifK_70MBOs_Wbh6asFvzcKqAxT5uHA?e=MEtQhc)
+### Inception Acta Semana 2
+Soporte reunión: [Acta reunión 18 de octubre  de 2021](https://uniandes.sharepoint.com/:w:/r/sites/Equipo-IngdeSoftwareparalaNube/_layouts/15/Doc.aspx?sourcedoc=%7BF4036616-1D16-4E8D-89B2-183C118A0E14%7D&file=Acta%20Sprint%200-2.docx&action=default&mobileredirect=true)
+
 
 ### Acuerdos de trabajo
+Contrato de equipo de trabajo: puede consultarlo en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ESEY37lD4a1KjbhnifK_70MBOs_Wbh6asFvzcKqAxT5uHA?e=MEtQhc)
 
 Se establecieron los siguientes acuerdos iniciales para el trabajo del equipo:  
 
