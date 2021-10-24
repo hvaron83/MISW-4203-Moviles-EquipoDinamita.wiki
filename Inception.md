@@ -1,3 +1,9 @@
+## Estimación historias de usuario
+
+Para puntuar y estimar las historias de usuario a desarrollar en relación a los sprints, se empleó la escala Fibonacci donde cada integrante del equipo estimo de acuerdo a la complejidad que se requiere para completar cada tarea. En primera instancia, se estableció la historia HU02 como historia de usuario base y se procedió a describir cada una de las actividades a realizar para el desarrollo de la misma. La estimación de horas se definido por consenso teniendo en cuenta la experiencia de los integrantes del equipo.
+
+[Documento estimación historias de usuario](https://uniandes.sharepoint.com/:x:/s/Equipo-IngdeSoftwareparalaNube/EQEihKDaCExDtbq1vxoYA8IB52o6VT3YCmdjx9kP_Dex8Q?e=ujlgXO)
+
 ## Backlog de producto
 
 | Id | Nombre | Resumen | Phu | Sprint | Tareas asociadas |
