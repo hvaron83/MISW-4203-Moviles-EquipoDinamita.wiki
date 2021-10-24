@@ -23,5 +23,5 @@ Para puntuar y estimar las historias de usuario a desarrollar en relación a los
 
 
 ## Retrospectiva
-
+[Clic para ver imagen en tablero](https://miro.com/app/board/o9J_loJZQBc=/)
 ![image](https://user-images.githubusercontent.com/78881056/138604300-504ae804-c6ee-459e-a542-6d7fddf19a2f.jpg)
