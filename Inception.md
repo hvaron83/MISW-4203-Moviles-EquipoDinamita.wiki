@@ -22,5 +22,6 @@ Para puntuar y estimar las historias de usuario a desarrollar en relación a los
 [Prototipo digital (WireFrame) Vinilos Mobile](https://www.figma.com/proto/0X6lzMYUNkZtcTQa8qLi0d/Vinilos-Mobile?node-id=9%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=9%3A3)
 
 
-
 ## Retrospectiva
+
+![image](https://user-images.githubusercontent.com/78881056/138604300-504ae804-c6ee-459e-a542-6d7fddf19a2f.jpg)
