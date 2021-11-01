@@ -1,1 +1,4 @@
-Sprint 1 page
+## Diseño arquitectónico
+
+
+## Estrategia de pruebas
