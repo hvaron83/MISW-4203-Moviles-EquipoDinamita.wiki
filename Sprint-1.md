@@ -1,7 +1,3 @@
-## APK
-En en el siguiente enlace encuentra el APK de la aplicación comprimido en formato ZIP:
-[app-vinilos.apk.zip](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/files/7493518/app-vinilos.apk.zip)
-
 ## Estrategia de pruebas
 Por medio de pruebas de interfaz gráfica se busca detectar defectos, tanto a nivel funcional como de interfaz de usuario; en la aplicación Vinilos Mobile versión v1.0.0. 
 [Documento estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ES_YF5-Km7RBikjidfPlmLcBHRXUR-OLxqsfD5PeP9Qg9Q?e=HYxpF7)
