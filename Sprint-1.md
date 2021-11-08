@@ -1,5 +1,5 @@
 ## APK
-En enl siguiente enlace encuentra el APK de la aplicación comprimido en formato ZIP:
+En en el siguiente enlace encuentra el APK de la aplicación comprimido en formato ZIP:
 [app-vinilos.apk.zip](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/files/7493518/app-vinilos.apk.zip)
 
 ## Estrategia de pruebas
