@@ -12,7 +12,4 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYL0IpfWbNtOgqxOWymIZBgB5XJ5TQHYG1cgDDDpAw0slA?e=fF3mLy)
 
-![DiagramaDeClasesVinilosMobile drawio](https://user-images.githubusercontent.com/78881056/139617958-d4ce4c95-12ab-4235-9480-b9ea0c4c0f4d.png)
-
-
-
+![DiagramaDeClasesVinilosMobile drawio](https://user-images.githubusercontent.com/78881056/140667509-3555e40e-1338-4545-ad4b-5b953f1af34e.png)
