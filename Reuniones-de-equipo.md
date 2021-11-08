@@ -8,8 +8,11 @@ Soporte reunión: [Acta reunión 11 de octubre  de 2021](https://uniandes.sharep
 ### Inception Acta Semana 2
 Soporte reunión: [Acta reunión 18 de octubre  de 2021](https://uniandes.sharepoint.com/:w:/r/sites/Equipo-IngdeSoftwareparalaNube/Documentos%20compartidos/Semana%202/Acta%20Sprint%200-2.docx?d=wf40366161d164e8d89b2183c118a0e14&csf=1&web=1&e=yb5Ztb)
 
-### Sprint 1 Acta Semana 3
+### Sprint 1 Acta 1 Semana 3
 Soporte reunión: [Acta reunión 25 de octubre  de 2021](https://uniandes.sharepoint.com/:w:/r/sites/Equipo-IngdeSoftwareparalaNube/_layouts/15/Doc.aspx?sourcedoc=%7BEAD3B729-9C96-4E59-A673-8893AC8B4909%7D&file=Acta%20Sprint%201.docx&action=default&mobileredirect=true)
+
+### Sprint 1 Acta 2 Semana 4
+Soporte reunión: [Acta reunión 2 de noviembre  de 2021](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/Efi3QWyrQl5Ht0qKHXe7m7sB11yRofyulWHFGFTBrOt4XQ?e=YfkSe0)
 
 ### Acuerdos de trabajo
 Contrato de equipo de trabajo: puede consultarlo en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ESEY37lD4a1KjbhnifK_70MBOs_Wbh6asFvzcKqAxT5uHA?e=MEtQhc)
