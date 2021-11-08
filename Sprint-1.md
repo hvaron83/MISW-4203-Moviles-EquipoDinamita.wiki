@@ -7,7 +7,7 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 
 [Inventario pruebas manuales](https://uniandes.sharepoint.com/:x:/s/Equipo-IngdeSoftwareparalaNube/EfSFWwQApQdDgrfZbyIRPWoB6vJ0OcgK6db544AiZlp42Q?e=WcIzAm)
 
-[Inventario pruebas E2E](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EbGlCXStv4pFsshOYQ29n8MBxJyRf2SL2REhKYcMjI_ywg?e=EprA2N)
+[Inventario pruebas E2E](https://uniandes.sharepoint.com/:w:/r/sites/Equipo-IngdeSoftwareparalaNube/_layouts/15/Doc.aspx?sourcedoc=%7B04D12AB4-2501-4775-B014-C7D06DE37018%7D&file=inventario-pruebas-extremo-extremo.docx&action=default&mobileredirect=true)
 
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYL0IpfWbNtOgqxOWymIZBgB5XJ5TQHYG1cgDDDpAw0slA?e=fF3mLy)
