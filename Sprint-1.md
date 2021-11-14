@@ -18,3 +18,5 @@ En el presente documento se establece la estrategia de arquitectura para el desa
 Durante la ejecución del primer Sprint, las horas planeadas fueron inferiores a las reales con una diferencia de 8 horas, lo cual se produjo por la curva de aprendizaje que requieren las herramientas para el desarrollo y pruebas como la aplicación metodologica que se requiere aplicar en el desarrollo de la aplicación.
 
 ![Gráfica velocidad Sprint1](https://user-images.githubusercontent.com/78881056/141699327-38422030-55a8-4822-8569-be7be34d9d25.png)
+
+## Retrospectiva
