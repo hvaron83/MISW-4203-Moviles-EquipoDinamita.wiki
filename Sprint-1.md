@@ -12,7 +12,7 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYL0IpfWbNtOgqxOWymIZBgB5XJ5TQHYG1cgDDDpAw0slA?e=fF3mLy)
 
-![DiagramaDeClasesVinilosMobile drawio](![DiagramaDeClasesVinilosMobileV2 copia](https://user-images.githubusercontent.com/78881056/141716506-924f6d55-ca4a-431c-84a5-c453dfd1ea4d.png)
+![DiagramaDeClasesVinilosMobileV2 copia](https://user-images.githubusercontent.com/78881056/141716506-924f6d55-ca4a-431c-84a5-c453dfd1ea4d.png)
 
 ## Gráfica de velocidad
 Durante la ejecución del primer Sprint, las horas planeadas fueron inferiores a las reales con una diferencia de 8 horas, lo cual se produjo por la curva de aprendizaje que requieren las herramientas para el desarrollo y pruebas como la aplicación metodologica que se requiere aplicar en el desarrollo de la aplicación.
