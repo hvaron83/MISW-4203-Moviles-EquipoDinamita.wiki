@@ -12,4 +12,13 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EdWBXTfOM0dHqklmjFn0mFAB09AhAgt2hF_mucouqFAa5g?e=EpfOIQ)
 
+## Micro Optimizaciones
+* Practicas utilizadas para el buen uso de memoria
+* Practicas utilizadas para evitar ANRs
+
+## Análisis de desempeño
+* Pruebas de perfilamiento
+* Pruebas en FireBase
+* Monkey
+
 ![DiagramaDeClasesVinilosMobileV2 copia](https://user-images.githubusercontent.com/78881056/141716506-924f6d55-ca4a-431c-84a5-c453dfd1ea4d.png)
