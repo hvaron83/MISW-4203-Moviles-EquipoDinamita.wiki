@@ -1,1 +1,18 @@
-Sprint 3 page
+## Estrategia de pruebas
+Por medio de pruebas de interfaz gráfica se busca detectar defectos, tanto a nivel funcional como de interfaz de usuario; en la aplicación Vinilos Mobile versión v1.1.0. 
+[Documento estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/Eb8ywoGcFy5AgZ-TVrH8f9IBSXuwf3eclDrDzh9kN3pXOQ?e=9hwWaf)
+
+## Inventario de pruebas
+Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en los siguientes enlaces:
+
+[Inventario pruebas manuales](https://uniandes.sharepoint.com/:x:/s/Equipo-IngdeSoftwareparalaNube/Eez1OrlTzYhOubFo8VK3IckB8ikE--wP0JVS89m4T0mMCg?e=7GIAyJ)
+
+[Inventario pruebas E2E](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EVbDZm04g25KkD8_d28gPF8BCJjWrH_z_FvVMV1TtrXN3A?e=XVuBIa)
+
+## Diseño arquitectónico
+En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ETu0qHhtY_lGqmjUHzD3lSEB3ggBpj451O-N1rw0OM9g1w?e=GaBySZ)
+
+## Micro Optimizaciones
+
+
+## Análisis de desempeño
