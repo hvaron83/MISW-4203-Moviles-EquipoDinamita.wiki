@@ -24,7 +24,7 @@ En el presente documento se establece la estrategia de arquitectura para el desa
 * Pruebas en FireBase [Ver](https://uniandes.sharepoint.com/:x:/r/sites/Equipo-IngdeSoftwareparalaNube/Documentos%20compartidos/Semana%206%20Moviles/Pruebas%20en%20Firebase.xlsx?d=wfda6f45002e241cbaa6f08a5625ed2d6&csf=1&web=1&e=HMKNMz)
 * Monkey [Ver](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/116)
 
-## Gráfica de velocidad
+## Gráfica de velocidad - Reflexión
 Para el desarrollo del segundo Sprint, aunque se intentó mantener un ritmo de trabajo sostenido, hacia el final de la semana 1 observamos que no estábamos alcanzando el cumplimiento de las actividades planeadas, dado que la curva de aprendizaje para la apropiación del lenguaje de desarrollo de cada individuo es diferente. Por otra parte, la inclusión de los issues reportados, las nuevas actividades como las co-rutinas, micro optimizaciones y una refactorización para ajustar la implementación de la arquitectura. Con la experiencia adquirida durante la semana 1 y principio de la semana 2, se intensificó el trabajo para realizar las actividades complementarias para implementar las micro optimizaciones y realizar el análisis de desempeño con perfilamiento de la aplicación. 
 
 Gracias a la experiencia de los integrantes del equipo, al final de la iteración se logró completar las actividades comprometidas superando por menos de dos horas el tiempo planeado en relación con el ejecutado.
