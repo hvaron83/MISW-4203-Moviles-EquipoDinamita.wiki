@@ -12,6 +12,8 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EdWBXTfOM0dHqklmjFn0mFAB09AhAgt2hF_mucouqFAa5g?e=EpfOIQ)
 
+![DiagramaDeClasesVinilosMobileV2 copia](https://user-images.githubusercontent.com/78881056/141716506-924f6d55-ca4a-431c-84a5-c453dfd1ea4d.png)
+
 ## Micro Optimizaciones
 [Documento practicas y optimizaciones](https://uniandes.sharepoint.com/:w:/r/sites/Equipo-IngdeSoftwareparalaNube/Documentos%20compartidos/Semana%206%20Moviles/optimizacion_vinilos.docx?d=w698de96f293c466ab1334fb5ebc8d017&csf=1&web=1&e=Ty309h)
 * Practicas utilizadas para el buen uso de memoria
@@ -28,5 +30,3 @@ Para el desarrollo del segundo Sprint, aunque se intentó mantener un ritmo de t
 Gracias a la experiencia de los integrantes del equipo, al final de la iteración se logró completar las actividades comprometidas superando por menos de dos horas el tiempo planeado en relación con el ejecutado.
 
 ![graficaVelocidadIteracion2](https://user-images.githubusercontent.com/78881056/143153975-1876f3ce-8a1e-48c6-b165-e3d278206f6e.PNG)
-
-![DiagramaDeClasesVinilosMobileV2 copia](https://user-images.githubusercontent.com/78881056/141716506-924f6d55-ca4a-431c-84a5-c453dfd1ea4d.png)
