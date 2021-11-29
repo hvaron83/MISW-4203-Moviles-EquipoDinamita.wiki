@@ -30,3 +30,8 @@ Para el desarrollo del segundo Sprint, aunque se intentó mantener un ritmo de t
 Gracias a la experiencia de los integrantes del equipo, al final de la iteración se logró completar las actividades comprometidas superando por menos de dos horas el tiempo planeado en relación con el ejecutado.
 
 ![graficaVelocidadIteracion2](https://user-images.githubusercontent.com/78881056/143153975-1876f3ce-8a1e-48c6-b165-e3d278206f6e.PNG)
+
+## Retrospectiva
+[Clic para ver imagen en tablero](https://miro.com/app/board/uXjVOfd4OME=/?invite_link_id=885929774327)
+[Clic para ver video retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/h_varon_uniandes_edu_co/EaJ2N0GYjhxAix1PEwf6hfYB6MvgFCi5dL4MOR0Ic296rQ?e=LlaLHF)
+![MISW-4203-Equipo21-Retrospectiva-Sprint2](https://user-images.githubusercontent.com/78881056/143806847-8504c127-c180-4417-961a-5143cf3c829b.jpeg)
