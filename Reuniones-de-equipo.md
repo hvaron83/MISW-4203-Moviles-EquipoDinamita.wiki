@@ -24,7 +24,7 @@ Soporte reunión: [Acta reunión 16 de noviembre  de 2021](https://uniandes.shar
 Soporte reunión: [Acta reunión 22 de noviembre  de 2021](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ETpK2KDSc_VMi0z10xlIO1wBtAh4y1Uz22HFj3UiVltrMA?e=nLX6fw)
 
 ### Sprint 3 Acta 2 Semana 8
-Soporte reunión: [Acta reunión 29 de noviembre de 2021](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EcdTd6z8qfJJtgsaR1HZEeYBWUuaNsOYpYvj5NyjVrr1Gg?e=tz0BtC)
+Soporte reunión: [Acta reunión 29 de noviembre de 2021](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ETNBw0xaYF1Km9fFCHNMSCIB0kxVAJPyL-Lq6z_f-fRuXw?e=9N5h3j)
 
 ### Acuerdos de trabajo
 Contrato de equipo de trabajo: puede consultarlo en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ESEY37lD4a1KjbhnifK_70MBOs_Wbh6asFvzcKqAxT5uHA?e=MEtQhc)
