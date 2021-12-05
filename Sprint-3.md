@@ -39,6 +39,8 @@ Se encontraron dos errores para los cuales se crea su respectivo issue en GitHub
 [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYMU4efilD9CnE1EnHti-rEBUW8O1Fr37cL-tMx4UZKEhA?e=u0SMgc)
 
 ### Pruebas E2E
+Se ejecutan pruebas E2E con espresso en dispositivo PIXEL 3 XL API 28 conversion de Android donde se cubren las historias de usuario desde la HU01 hasta la HU08. [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](
+https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EVh1y60quA9Hp4kdbMhCF8kBsqsmHW4Vk5t0RODdv8Lh2w?e=4Fxk62)
 
 ## Optimizaciones de desempeño
 En esta sección se relacionan las acciones aplicadas para favorecer el desempeño de la aplicación, para consultar el documento completo haga clic [aquí.](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EdeD6whG799DrhtqOq9oZZkB1a7Y1eZqcb9_QsHxOoeuCw?e=EWply0)
