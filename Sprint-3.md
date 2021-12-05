@@ -14,14 +14,26 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 
 ## Resultados de las pruebas
 
-## Pruebas exploratorias
-* Pruebas aleatorias
+## Pruebas de reconocimiento
 
-* Pruebas sistematicas
+### Pruebas aleatorias
+Se ejecutan este tipo de pruebas para interactuar con interfaz grafica de la aplicación mediante eventos aleatorios que permitan explorar diferentes escenarios a los contemplados en la otras pruebas.
+
+La ejecución de las pruebas aleatorias se realizo con la siguiente parametrización: .\adb shell monkey -p com.uniandes.vinilo -v 3000 -pct-appswitch
+
+| ID | Descripción| Url |
+| -- | -- | -- |
+| EM1 |:Sending Flip keyboardOpen=false Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied) | [Issue github](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/122 ) |
+| EM2 |:Sending Flip keyboardOpen=true Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)  | [Issue github](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/issues/123 ) |
+
+Se encontraron dos errores para los cuales se crea su respectivo issue en GitHub. Puede consultar [documento](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EfGa_EHrbLxOmF-o8DcUbawB0GHHXYl3TMWr3FaTXrtLdg?e=ZkumgL) y el [log](https://uniandes.sharepoint.com/:u:/s/Equipo-IngdeSoftwareparalaNube/EdIqXBPsXXNNlj9MDNuQljsBzbWkBLaps8NGhHYp4h9GKw?e=FCa2vy) completo haciendo click en el enlace respectivo.
+
+
+### Pruebas sistematicas
 
 ## Pruebas de desmpeño
 * Reporte code analizer
-* Resultado final perfilamiento de la aplicación
+* [Resultado final perfilamiento sprint3 aplicacion vinilos](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EcdTd6z8qfJJtgsaR1HZEeYBWUuaNsOYpYvj5NyjVrr1Gg?e=L9a6xv)
 
 ## Pruebas de accesibilidad
 [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYMU4efilD9CnE1EnHti-rEBUW8O1Fr37cL-tMx4UZKEhA?e=u0SMgc)
