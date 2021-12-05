@@ -26,3 +26,10 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYMU4efilD9CnE1EnHti-rEBUW8O1Fr37cL-tMx4UZKEhA?e=u0SMgc)
 
 ### Optimizaciones de desempeño
+En esta sección se relacionan las acciones aplicadas para favorecer el desempeño de la aplicación, para consultar el documento completo haga clic [aquí.](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EdeD6whG799DrhtqOq9oZZkB1a7Y1eZqcb9_QsHxOoeuCw?e=EWply0)
+
+El siguiente fragmento de código corresponde al llamado de los servicios del API de álbumes al cual se le pueden realizar varias optmizaciones:
+
+![MicroOptimizacion redundancia objetos](https://user-images.githubusercontent.com/78881056/144733144-cea32e67-3155-4cfa-92e9-0cb1ad914135.png)
+
+En primer lugar, la variable “item” esta dentro de la iteración del for lo que redunda en la creación de objetos en memoria que pueden impactar el rendimiento y aún mas cuando la lista de objetos recuperados es de cientos. Otro inconveniente detectado es la asignación de datos en la clase Album que no son usados desde la pantalla. Para recordar en nuestra pantalla solo ocupamos mostrar el cover y la descripción, puesto que el detalle del álbum se vuelve a consultar desde la API una vez se ingresa al detalle. 
