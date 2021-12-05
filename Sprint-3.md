@@ -25,4 +25,4 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 ### Análisis de accesibilidad
 [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYMU4efilD9CnE1EnHti-rEBUW8O1Fr37cL-tMx4UZKEhA?e=u0SMgc)
 
-## Optimizaciones de desempeño
+### Optimizaciones de desempeño
