@@ -5,6 +5,8 @@ Por medio de pruebas de interfaz gráfica se busca detectar defectos, tanto a ni
 ## Inventario de pruebas
 Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en los siguientes enlaces:
 
+### Pruebas exploratorias (Monkey)
+
 [Inventario pruebas manuales](https://uniandes.sharepoint.com/:x:/s/Equipo-IngdeSoftwareparalaNube/Eez1OrlTzYhOubFo8VK3IckB8ikE--wP0JVS89m4T0mMCg?e=7GIAyJ)
 
 [Inventario pruebas E2E](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/Eb2s_Q5MzXNNgY7tDbzdS7wBf7XADiEWaNMvk4NmHwqO_Q?e=CWxKZi)
