@@ -14,18 +14,19 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 
 ## Resultados de las pruebas
 
-### Pruebas exploratorias (Monkey)
+## Pruebas exploratorias
+### Pruebas aleatorias
 
 ### Pruebas sistematicas
 
-### Pruebas de desmpeño
+## Pruebas de desmpeño
 * Reporte code analizer
 * Resultado final perfilamiento de la aplicación
 
-### Análisis de accesibilidad
+## Pruebas de accesibilidad
 [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYMU4efilD9CnE1EnHti-rEBUW8O1Fr37cL-tMx4UZKEhA?e=u0SMgc)
 
-### Optimizaciones de desempeño
+## Optimizaciones de desempeño
 En esta sección se relacionan las acciones aplicadas para favorecer el desempeño de la aplicación, para consultar el documento completo haga clic [aquí.](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EdeD6whG799DrhtqOq9oZZkB1a7Y1eZqcb9_QsHxOoeuCw?e=EWply0)
 
 El siguiente fragmento de código corresponde al llamado de los servicios del API de álbumes al cual se le pueden realizar varias optmizaciones:
