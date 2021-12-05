@@ -14,3 +14,9 @@ En el presente documento se establece la estrategia de arquitectura para el desa
 
 ## Análisis de accesibilidad
 [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYMU4efilD9CnE1EnHti-rEBUW8O1Fr37cL-tMx4UZKEhA?e=u0SMgc)
+
+## Optimizaciones de desempeño
+
+## Resultados de las pruebas
+
+## Resultado final perfilamiento
