@@ -5,7 +5,7 @@ En el presente documento se establece la estrategia de arquitectura para el desa
 Por medio de pruebas de interfaz gráfica se busca detectar defectos, tanto a nivel funcional como de interfaz de usuario; en la aplicación Vinilos Mobile versión v1.1.0. 
 [Documento estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/Eb8ywoGcFy5AgZ-TVrH8f9IBSXuwf3eclDrDzh9kN3pXOQ?e=9hwWaf)
 
-## Inventario de pruebas
+### Inventario de pruebas
 Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en los siguientes enlaces:
 
 [Inventario pruebas manuales](https://uniandes.sharepoint.com/:x:/s/Equipo-IngdeSoftwareparalaNube/Eez1OrlTzYhOubFo8VK3IckB8ikE--wP0JVS89m4T0mMCg?e=7GIAyJ)
