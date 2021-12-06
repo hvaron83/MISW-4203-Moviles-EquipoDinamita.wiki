@@ -15,6 +15,12 @@ Para ver el detalle del inventario de cada tipo de pruebas puede visualizarlo en
 
 [Inventario pruebas E2E](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/Eb2s_Q5MzXNNgY7tDbzdS7wBf7XADiEWaNMvk4NmHwqO_Q?e=CWxKZi)
 
+## Estrategia de pruebas accesibilidad
+Para las pruebas de accesibilidad los escenarios que se definieron son los siguientes:
+
+- Navegar por todas las pantallas grabando con la aplicación Test accesibilidad para encontrar posibles issues.
+- Navegar por todas las pantallas haciendo uso del Talkback de Android y documentando el proceso.
+
 ## Resultados de las pruebas
 
 ### Pruebas de reconocimiento
