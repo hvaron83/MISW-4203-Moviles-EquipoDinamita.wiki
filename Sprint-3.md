@@ -47,7 +47,6 @@ Se encontraron dos errores para los cuales se crea su respectivo issue en GitHub
 [Evidencia firebase](https://uniandes.sharepoint.com/:u:/s/Equipo-IngdeSoftwareparalaNube/ESe0kQi2fsFBgM8zMR3V9OkB2HCIsheqg5OfIwXyTGtFRQ?e=BEhIre)
 
 ### Pruebas de desempeño
-* Reporte code analizer
 * [Resultado final perfilamiento sprint3 aplicacion vinilos](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EcdTd6z8qfJJtgsaR1HZEeYBWUuaNsOYpYvj5NyjVrr1Gg?e=L9a6xv)
 
 ### Pruebas de accesibilidad
