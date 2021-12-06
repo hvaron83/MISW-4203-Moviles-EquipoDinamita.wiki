@@ -1,3 +1,7 @@
+## APK Sprint 3
+En en el siguiente enlace encuentra el APK de la tercera iteración de la aplicación vinilos comprimido en formato ZIP:
+[app-vinilos-sprint3.apk.zip](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/files/7658017/app-vinilos-sprint3.apk.zip)
+
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ER6nOYreEb9GmtCvgDJC0J4BPF_4l7DdcXpnhAm8woHaIA?e=YfhQuz)
 
