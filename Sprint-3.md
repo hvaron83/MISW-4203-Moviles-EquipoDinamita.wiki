@@ -1,6 +1,8 @@
 ## APK Sprint 3
 En en el siguiente enlace encuentra el APK de la tercera iteración de la aplicación vinilos comprimido en formato ZIP:
 [app-vinilos-sprint3.apk.zip](https://github.com/hvaron83/MISW-4203-Moviles-EquipoDinamita/files/7658017/app-vinilos-sprint3.apk.zip)
+## Demo app
+[Ver videos demostración](https://uniandes.sharepoint.com/:f:/s/Equipo-IngdeSoftwareparalaNube/EgvRGxKWdOpOu7FSAuOvr8EBq0Aj0d812VvrkS-gPqKsfA?e=qim6z3)
 
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ER6nOYreEb9GmtCvgDJC0J4BPF_4l7DdcXpnhAm8woHaIA?e=YfhQuz)
@@ -43,6 +45,7 @@ Se encontraron dos errores para los cuales se crea su respectivo issue en GitHub
 
 
 * Pruebas sistemáticas
+[Evidencia firebase](https://uniandes.sharepoint.com/:u:/s/Equipo-IngdeSoftwareparalaNube/ESe0kQi2fsFBgM8zMR3V9OkB2HCIsheqg5OfIwXyTGtFRQ?e=BEhIre)
 
 ### Pruebas de desempeño
 * Reporte code analizer
