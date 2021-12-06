@@ -1,6 +1,9 @@
 ## Diseño arquitectónico
 En el presente documento se establece la estrategia de arquitectura para el desarrollo de la aplicación vinilos Mobile. Para ver el documento completo haga clic en el siguiente [enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/ER6nOYreEb9GmtCvgDJC0J4BPF_4l7DdcXpnhAm8woHaIA?e=YfhQuz)
 
+## Demostración de la aplicación
+A continuación presentamos el video de la demostración de la aplicación en algunos dispositivos móviles
+
 ## Estrategia de pruebas
 Por medio de pruebas de interfaz gráfica se busca detectar defectos, tanto a nivel funcional como de interfaz de usuario; en la aplicación Vinilos Mobile versión v1.1.0. 
 [Documento estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/Eb8ywoGcFy5AgZ-TVrH8f9IBSXuwf3eclDrDzh9kN3pXOQ?e=9hwWaf)
@@ -29,9 +32,9 @@ La ejecución de las pruebas aleatorias se realizo con la siguiente parametrizac
 Se encontraron dos errores para los cuales se crea su respectivo issue en GitHub. Puede consultar [documento](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EfGa_EHrbLxOmF-o8DcUbawB0GHHXYl3TMWr3FaTXrtLdg?e=ZkumgL) y el [log](https://uniandes.sharepoint.com/:u:/s/Equipo-IngdeSoftwareparalaNube/EdIqXBPsXXNNlj9MDNuQljsBzbWkBLaps8NGhHYp4h9GKw?e=FCa2vy) completo haciendo click en el enlace respectivo.
 
 
-* Pruebas sistematicas
+* Pruebas sistemáticas
 
-### Pruebas de desmpeño
+### Pruebas de desempeño
 * Reporte code analizer
 * [Resultado final perfilamiento sprint3 aplicacion vinilos](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EcdTd6z8qfJJtgsaR1HZEeYBWUuaNsOYpYvj5NyjVrr1Gg?e=L9a6xv)
 
@@ -39,7 +42,7 @@ Se encontraron dos errores para los cuales se crea su respectivo issue en GitHub
 [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EYMU4efilD9CnE1EnHti-rEBUW8O1Fr37cL-tMx4UZKEhA?e=u0SMgc)
 
 ### Pruebas E2E
-Se ejecutan pruebas E2E con espresso en dispositivo PIXEL 3 XL API 28 conversion de Android donde se cubren las historias de usuario desde la HU01 hasta la HU08. [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](
+Se ejecutan pruebas E2E con espresso en dispositivo PIXEL 3 XL API 28 conversión de Android donde se cubren las historias de usuario desde la HU01 hasta la HU08. [Para ver el reporte detallado puede visualizarlo en el siguiente enlace](
 https://uniandes.sharepoint.com/:w:/s/Equipo-IngdeSoftwareparalaNube/EVh1y60quA9Hp4kdbMhCF8kBsqsmHW4Vk5t0RODdv8Lh2w?e=4Fxk62)
 
 ## Optimizaciones de desempeño
